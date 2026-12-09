@@ -1,0 +1,16 @@
+Codice: GPU02
+Nome: RTX_4070
+Quantita: 3
+Prezzo 649.90
+--------------------------------
+Codice: SSD04
+Nome: Samsung_1TB
+Quantita: 4
+Prezzo 89.90
+--------------------------------
+Codice: PSU05
+Nome: Seasonic_750W
+Quantita: 2
+Prezzo 135.00
+--------------------------------
+Il Numero di Prodotti da Riordinare è: 3

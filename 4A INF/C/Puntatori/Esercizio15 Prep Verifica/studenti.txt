@@ -1,0 +1,15 @@
+Nome: Giorgia
+Cognome: Abbona
+Voto Scritto: 10.00
+Voto Orale: 10.00
+Voto Pratico: 10.00
+Media: 10.00
+--------------------------
+Nome: Sirio
+Cognome: Perrone
+Voto Scritto: 4.00
+Voto Orale: 4.00
+Voto Pratico: 4.00
+Media: 4.00
+--------------------------
+Media Totale: 7.00
